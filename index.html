@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Romynce</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: #faf8f5;
+      color: #1f1f1f;
+    }
+    .page {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 28px 18px 40px;
+    }
+    header { text-align: center; margin-bottom: 28px; }
+    .logo-mark {
+      width: 120px;
+      height: 120px;
+      margin: 0 auto 14px;
+      border-radius: 50%;
+      display: block;
+      object-fit: cover;
+      box-shadow: 0 8px 24px rgba(70, 54, 40, 0.08);
+    }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 38px;
+      letter-spacing: 1px;
+      margin: 8px 0 8px;
+      font-weight: 500;
+    }
+    .tagline { color: #777; font-size: 14px; margin: 0; }
+    .nav {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      margin: 22px 0 8px;
+      flex-wrap: wrap;
+    }
+    .nav a {
+      border: 1px solid #e2d8cc;
+      border-radius: 999px;
+      padding: 8px 14px;
+      background: #fffdfb;
+      font-size: 13px;
+      color: #5d5047;
+      text-decoration: none;
+    }
+    .section-title {
+      margin: 38px 0 8px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 24px;
+      font-weight: 500;
+      letter-spacing: 0.2px;
+    }
+    .subsection-title {
+      margin: 18px 0 14px;
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: #8a6f61;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .card {
+      background: #fffdfb;
+      border: 1px solid #eee6dc;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 8px 26px rgba(70, 54, 40, 0.07);
+    }
+    .image-wrap {
+      aspect-ratio: 4 / 5;
+      background: #efe8df;
+      overflow: hidden;
+    }
+    .image-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .coming-soon {
+      aspect-ratio: 4 / 5;
+      background: linear-gradient(135deg, #f6f0ea, #fffdfb);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #8a8178;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 24px;
+      letter-spacing: 0.8px;
+      text-transform: lowercase;
+    }
+    .content { padding: 15px; text-align: center; }
+    .content h3 {
+      margin: 0 0 6px;
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      text-transform: uppercase;
+    }
+    .desc {
+      margin: 0 0 10px;
+      color: #777;
+      font-size: 13px;
+      line-height: 1.4;
+    }
+    .price { font-size: 15px; font-weight: 700; margin-bottom: 12px; }
+    button {
+      width: 100%;
+      border: 1px solid #b89a83;
+      background: transparent;
+      color: #3b2d25;
+      padding: 10px 12px;
+      border-radius: 999px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    button:hover { background: #f3ebe4; }
+    .info {
+      margin-top: 28px;
+      padding: 18px;
+      background: #fffdfb;
+      border: 1px solid #eee6dc;
+      border-radius: 18px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      font-size: 13px;
+      color: #5f5a55;
+      line-height: 1.55;
+    }
+    .info strong {
+      display: block;
+      color: #1f1f1f;
+      margin-bottom: 4px;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+    footer { text-align: center; margin-top: 22px; color: #777; font-size: 13px; }
+    @media (max-width: 760px) {
+      .grid { grid-template-columns: 1fr; }
+      .info { grid-template-columns: 1fr; }
+      h1 { font-size: 30px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <img class="logo-mark" src="logo.png" alt="Romynce logo" />
+      <h1>Romynce</h1>
+      <p class="tagline">能一直留存的浪漫</p>
+      <div class="nav">
+        <a href="#balloon-bouquet">Balloon Bouquet</a>
+        <a href="#mini-romance">Mini Romance</a>
+        <a href="#diy-kits">DIY Kits</a>
+      </div>
+    </header>
+
+    <section id="balloon-bouquet">
+      <h2 class="section-title">Balloon Bouquet</h2>
+      <h3 class="subsection-title">No.35</h3>
+      <div class="grid">
+        <article class="card"><div class="image-wrap"><img src="flower_bouquet_1.png" alt="Pink Bloom Balloon Bouquet" /></div><div class="content"><h3>Pink Bloom Bouquet</h3><p class="desc">Medium</p><div class="price">$35 CAD</div><button onclick="order('Pink Bloom Bouquet')">Order by Email</button></div></article>
+        <article class="card"><div class="image-wrap"><img src="flower_bouquet_2.png" alt="Sunshine Smile Balloon Bouquet" /></div><div class="content"><h3>Sunshine Smile Bouquet</h3><p class="desc">Medium</p><div class="price">$35 CAD</div><button onclick="order('Sunshine Smile Bouquet')">Order by Email</button></div></article>
+        <article class="card"><div class="image-wrap"><img src="flower_bouquet_3.png" alt="Cute Girl Balloon Bouquet" /></div><div class="content"><h3>Cute Girl Bouquet</h3><p class="desc">Medium</p><div class="price">$35 CAD</div><button onclick="order('Cute Girl Bouquet')">Order by Email</button></div></article>
+        <article class="card"><div class="image-wrap"><img src="flower_bouquet_4.png" alt="Colorful Tulip Balloon Bouquet" /></div><div class="content"><h3>Colorful Tulip Bouquet</h3><p class="desc">Medium</p><div class="price">$35 CAD</div><button onclick="order('Colorful Tulip Bouquet')">Order by Email</button></div></article>
+        <article class="card"><div class="image-wrap"><img src="flower_bouquet_5.png" alt="Yellow Daisy Balloon Bouquet" /></div><div class="content"><h3>Yellow Daisy Bouquet</h3><p class="desc">Medium</p><div class="price">$35 CAD</div><button onclick="order('Yellow Daisy Bouquet')">Order by Email</button></div></article>
+      </div>
+    </section>
+
+    <section id="mini-romance">
+      <h2 class="section-title">Mini Romance</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="coming-soon">coming soon</div>
+          <div class="content"><h3>Crochet mini charms</h3><p class="desc">Daily surprise.</p><div class="price">Coming soon</div><button onclick="order('Mini Romance')">Ask by Email</button></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="diy-kits">
+      <h2 class="section-title">DIY Kits</h2>
+      <div class="grid">
+        <article class="card"><div class="coming-soon">coming soon</div><div class="content"><h3>Balloon DIY Kit</h3><p class="desc">Beginner-friendly balloon kit.</p><div class="price">Coming soon</div><button onclick="order('Balloon DIY Kit')">Ask by Email</button></div></article>
+        <article class="card"><div class="coming-soon">coming soon</div><div class="content"><h3>Crochet DIY Kit</h3><p class="desc">Beginner-friendly crochet kit.</p><div class="price">Coming soon</div><button onclick="order('Crochet DIY Kit')">Ask by Email</button></div></article>
+      </div>
+    </section>
+
+    <section class="info">
+      <div><strong>How to order</strong>Click “Order by Email” and send the product name + quantity.</div>
+      <div><strong>Payment</strong>E-transfer to the email within 24 hours to confirm your order.</div>
+      <div><strong>Pickup / Delivery</strong>Pickup: free. Local delivery nearby: $5–10 depending on distance.</div>
+    </section>
+
+    <footer>Romynce · Toronto · romynce.studio@gmail.com</footer>
+  </main>
+
+  <script>
+    const BRAND_EMAIL = "romynce.studio@gmail.com";
+
+    function order(product) {
+      const subject = `Order: ${product}`;
+      const body = `Hi Romynce,\n\nI would like to order:\nProduct: ${product}\nQuantity:\nPreferred option: Pickup / Local delivery\nPreferred date:\n\nI understand e-transfer within 24 hours is required to confirm the order.\n\nThanks!`;
+      window.location.href = `mailto:${BRAND_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    }
+  </script>
+</body>
+</html>
